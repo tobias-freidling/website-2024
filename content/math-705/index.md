@@ -177,10 +177,18 @@ Optional reading:
 - Less technical overview of external validity: *Findley, M.G., Kikuta, K. and Denly, M. (2021) ‘External Validity’, Annual Review of Political Science, 24(1), pp. 365–393.*
 [link](https://doi.org/10.1146/annurev-polisci-041719-102556)
 
+**By Popular Demand**
+- Connection to quantum theory: *Gill, R.D. (2014) ‘Statistics, Causality and Bell’s Theorem’, Statistical Science, 29(4), pp. 512–528.*
+[link](https://doi.org/10.1214/14-STS490)
+
 
 
 **Bonus Material**
 - What is good statistical evidence?: *Chugg, B., Ramdas, A. and Grünwald, P. (2026) ‘E-values as statistical evidence: a comparison to Bayes factors, likelihoods, and p-values’, Synthese, 208(3), p. 130.*
 [link](https://doi.org/10.1007/s11229-026-05779-4)
+- Randomness and Machine Learning: *Gruber, C. et al. (2026) ‘Sources of Uncertainty in Supervised Machine Learning—a Statisticians’ View’, Statistical Science, 41(3), pp. 671–696.*
+[link](https://doi.org/10.1214/25-STS1003)
+- Video about random number generation: *The Hidden Pattern Inside Every "Random" Event*
+[link](https://youtu.be/uXuQF_PPg5U?si=c4_rRWPLZMt9Mm4d)
 
 
